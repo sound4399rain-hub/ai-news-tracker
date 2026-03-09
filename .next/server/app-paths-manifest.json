@@ -1,0 +1,6 @@
+{
+  "/api/ai-news/route": "app/api/ai-news/route.js",
+  "/api/ai-trends/route": "app/api/ai-trends/route.js",
+  "/api/ai-video-skills/route": "app/api/ai-video-skills/route.js",
+  "/page": "app/page.js"
+}

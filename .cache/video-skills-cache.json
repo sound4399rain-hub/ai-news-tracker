@@ -1,0 +1,88 @@
+{
+  "prompt": {
+    "results": [
+      {
+        "id": 1,
+        "title": "Google's latest AI tool wants you to think you're a music producer",
+        "url": "https://www.digitaltrends.com/computing/googles-latest-ai-tool-wants-you-to-think-youre-a-music-producer/",
+        "snippet": "With ProducerAI joining Google Labs, Google is combining music generation, album art, and AI video creation into a single prompt-driven workflow aimed at aspiring music producers.",
+        "source": "Digital Trends",
+        "date": "2026-02-25T17:21:41Z",
+        "image": "https://www.digitaltrends.com/tachyon/2026/02/google-labs-ai-music-produceAI.jpg?resize=1200%2C630"
+      },
+      {
+        "id": 2,
+        "title": "From prompt to beat: Google unveils Lyria 3 for instant AI music creation",
+        "url": "https://www.bolnews.com/technology/from-prompt-to-beat-google-unveils-lyria-3-for-instant-ai-music-creation/",
+        "snippet": "Imagine composing a flawless, studio-quality music track in mere seconds simply by describing it in words or uploading an image or video.",
+        "source": "BOL News",
+        "date": "2026-02-21T10:04:56Z",
+        "image": "https://www.bolnews.com/wp-content/uploads/2026/02/Lyria-3.webp"
+      },
+      {
+        "id": 3,
+        "title": "What Is Google Lyria 3? New Gemini AI Music Tool That Creates Songs From Text, Images And Videos: How It Works",
+        "url": "https://www.timesnownews.com/technology-science/what-is-google-lyria-3-new-gemini-ai-music-tool-that-creates-songs-from-text-images-and-videos-how-it-works-article-153639665",
+        "snippet": "Google Lyria 3: Gemini will transform your prompt into a high-quality track. You can even ask Gemini to take inspiration from a photo or video you upload., Technology & Science, Times Now",
+        "source": "Times Now",
+        "date": "2026-02-19T02:31:00Z",
+        "image": "https://images.timesnownews.com/thumb/msid-153639665,width-1280,height-720,resizemode-75/153639665.jpg"
+      },
+      {
+        "id": 4,
+        "title": "AI Video Arms Race Expands as ByteDance Enters the Field, Raising Stakes for NVDA and GOOGL",
+        "url": "https://markets.businessinsider.com/news/stocks/ai-video-arms-race-expands-as-bytedance-enters-the-field-raising-stakes-for-nvda-and-googl-1035828858",
+        "snippet": "ByteDance, the parent company of TikTok, has launched Seedance 2.0, a new AI model that generates a short video from a single text prompt, with ...",
+        "source": "Markets Insider",
+        "date": "2026-02-15T10:48:37Z",
+        "image": "https://blog.tipranks.com/wp-content/uploads/2026/02/image-1699-1024x192.png?utm_source=markets.businessinsider.com&utm_medium=referral"
+      },
+      {
+        "id": 5,
+        "title": "Hollywood shaken by Brad Pitt-Tom Cruise fight video made with Chinese AI: ‘over for us’",
+        "url": "https://www.scmp.com/news/world/united-states-canada/article/3343548/hollywood-shaken-brad-pitt-tom-cruise-fight-video-made-chinese-ai-over-us",
+        "snippet": "The viral clip was generated with a two-line prompt on Seedance 2.0, a platform owned by ByteDance, the company behind TikTok.",
+        "source": "South China Morning Post",
+        "date": "2026-02-13T22:29:26Z",
+        "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/02/14/2bf7a271-ace1-4a25-88b4-c28d29ae9b5f_0375db3c.jpg?itok=fRxpPSzW&v=1771021756"
+      },
+      {
+        "id": 6,
+        "title": "Did Tom Cruise and Brad Pitt really fight on a rooftop? Here’s the truth",
+        "url": "https://economictimes.indiatimes.com/news/new-updates/two-line-prompt-two-a-list-faces-zero-consent-why-a-fake-tom-cruisebrad-pitt-fight-has-hollywood-sweating/articleshow/128261171.cms",
+        "snippet": "A viral AI-generated clip featuring digital Tom Cruise and Brad Pitt fighting has Hollywood on edge. Created with a simple two-line prompt on ByteDance's Seedance 2.0, the hyper-realistic video raises serious concerns about likeness rights, democratized filmmaking, and the future of creative ownership.",
+        "source": "The Economic Times",
+        "date": "2026-02-12T14:07:00Z",
+        "image": "https://img.etimg.com/thumb/msid-128262115,width-1200,height-630,imgsize-610100,overlay-economictimes/articleshow.jpg"
+      },
+      {
+        "id": 7,
+        "title": "Top 5 Best AI Music Generators in 2026: Creating Studio-Quality Hits in Seconds",
+        "url": "https://techbullion.com/top-5-best-ai-music-generators-in-2026-creating-studio-quality-hits-in-seconds/",
+        "snippet": "By 2026, the music production landscape has shifted permanently. The days when creating a professional-sounding track required a million-dollar studio, a session band, and months of mixing are over. We have entered the era of Generative Audio. Today, Artificial Intelligence allows anyone—from video editors and game developers to aspiring songwriters—to turn a simple text prompt […]",
+        "source": "TechBullion",
+        "date": "2026-02-12T12:44:46Z",
+        "image": "https://techbullion.com/wp-content/uploads/2026/02/top-6-best-free-ai-music-generators-of-2024-1000x600.jpg"
+      },
+      {
+        "id": 8,
+        "title": "ByteDance's new AI video model goes viral as China looks for second DeepSeek moment",
+        "url": "https://www.devdiscourse.com/article/technology/3802381-bytedances-new-ai-video-model-goes-viral-as-china-looks-for-second-deepseek-moment",
+        "snippet": "\"This year, the continued breakout success of Seedance 2.0 and ​similar innovations has gone even further, giving rise to a wave of admiration for China within Silicon Valley.\" The ⁠buzz generated by Seedance 2.0 was underscored when the world's richest man Elon Musk replied to a post praising the model on his social media ⁠platform ​X by commenting, \"It's happening fast.\" Users on China's Weibo microblogging platform shared videos generated by the AI model that showcased the complexity and image quality of its output, no matter how bizarre the prompt.",
+        "source": "Devdiscourse",
+        "date": "2026-02-12T09:32:22Z",
+        "image": "https://www.devdiscourse.com/remote.axd?https://devdiscourse.blob.core.windows.net/imagegallery/29_02_2020_16_59_02_2201424.jpg?width=920&format=jpeg"
+      },
+      {
+        "id": 9,
+        "title": "The Control Revolution: How Seedance 2.0 is Architecting the Future of Precision AI Video",
+        "url": "https://techbullion.com/the-control-revolution-how-seedance-2-0-is-architecting-the-future-of-precision-ai-video/",
+        "snippet": "For the past two years, the generative AI video landscape has been characterized by a certain “lottery-like” unpredictability. Creators would input a prompt, wait several minutes, and cross their fingers, hoping the AI wouldn’t hallucinate a third arm or ignore a crucial camera movement. While visually stunning, these tools often fell short of professional production […]",
+        "source": "TechBullion",
+        "date": "2026-02-07T07:40:38Z",
+        "image": "https://techbullion.com/wp-content/uploads/2026/02/Screenshot-2026-02-07-134759.png"
+      }
+    ],
+    "lastUpdated": "2026-03-09T03:08:27.184Z"
+  }
+}
